@@ -1,0 +1,2 @@
+172.18.0.1 - - [25/Mar/2026:14:31:28 +0000] "GET / HTTP/1.1" 200 183 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:148.0) Gecko/20100101 Firefox/148.0"
+172.18.0.1 - - [25/Mar/2026:14:31:29 +0000] "GET /favicon.ico HTTP/1.1" 200 183 "http://localhost:8084/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:148.0) Gecko/20100101 Firefox/148.0"
